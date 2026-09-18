@@ -1,5 +1,19 @@
-__pycache__/
+# R
+.Rhistory
+.Rdata
+.RData
+.Ruserdata
+.Rproj.user/
+
+# Output (generated files)
+output/
+
+# IDE
 .vscode/
-catboost_info
-*test*
-data/
+
+# CatBoost
+catboost_info/
+
+# OS
+.DS_Store
+Thumbs.db
